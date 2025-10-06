@@ -1,0 +1,13 @@
+pyproject.toml
+src/calcapp/__init__.py
+src/calcapp/calculation.py
+src/calcapp/cli.py
+src/calcapp/operation.py
+src/calcapp.egg-info/PKG-INFO
+src/calcapp.egg-info/SOURCES.txt
+src/calcapp.egg-info/dependency_links.txt
+src/calcapp.egg-info/entry_points.txt
+src/calcapp.egg-info/top_level.txt
+tests/test_calculations.py
+tests/test_cli.py
+tests/test_operations.py
